@@ -3,6 +3,9 @@ from requests.auth import HTTPBasicAuth
 import pandas as pd
 import time
 import os
+from dotenv import load_dotenv
+load_dotenv()
+
 
 # ====== CONFIGURACIÓN ======
 EMAIL = os.getenv("ALEGRA_EMAIL")

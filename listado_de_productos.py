@@ -2,6 +2,9 @@ import requests
 from requests.auth import HTTPBasicAuth
 import pandas as pd
 import os
+from dotenv import load_dotenv
+load_dotenv()
+
 
 # ====== CREDENCIALES ======
 EMAIL = os.getenv("ALEGRA_EMAIL")
